@@ -32,4 +32,9 @@ It comes with the size of 2ft×2ft×2ft with battery automated and it can be use
 This machine comes with dust and water proof protection for it to long last and to be more durable. 
 It also comes with in built notification and alert system which enables the detection of urea present in the machine and
 and alert the end and start of the process and also shows the amount of urea used for a single process  
+## 1.3 BASIC SURVEY AND REQUIREMENTS
+TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
+|SL.NO.|OBSERVATION FROM SURVEYS|REQUIREMENTS|
+|------|------------------------|------------|
+|01.|weight of machine|It sh|
 
