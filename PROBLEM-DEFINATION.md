@@ -22,3 +22,14 @@ TABLE 01: QUESTION AND ANSWER
 |15|what is the minimum operating time required?|3 hours|Constraint|
 |16|what is the quantity of the urea container?|250-450 grams|Constraint|
 
+##1.2 PROBLEM DEFINATION:
+"Urea is one of the necessary item used in agriculture for the proper growth of plants
+"Proper use of urea using a proper machine gives us the best yield.
+So for that we have come up with the idea of a Lightweight labor semi-automated backpack machine for urea dispensing.
+This machine is cost effective, aesthetically pleasing and being portable with easy handling.
+It comes with the size of 2ft×2ft×2ft with battery automated and it can be used for 3 hours in a run.
+250-450 grams of urea can easily be used by this machine without causing any underuse or overuse of the urea.
+This machine comes with dust and water proof protection for it to long last and to be more durable. 
+It also comes with in built notification and alert system which enables the detection of urea present in the machine and
+and alert the end and start of the process and also shows the amount of urea used for a single process  
+
