@@ -41,3 +41,4 @@ TABLE 2: OBSERVATION FROM A LITERATURE SURVEY
 |03.   |material to be used|materials used to build,must be non toxic and light weight|
 |04.   |duration of operation|the machine should work fine for atleast 3 hours|
 |05.   |area of urea dispensed|1/2 acre|
+## IDENTIFYING CLIENT'S OBJECTIVES
