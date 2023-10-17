@@ -23,7 +23,7 @@ TABLE 01: QUESTION AND ANSWER
 |16|what is the quantity of the urea container?|250-450 grams|Constraint|
 
 ##**1.2 PROBLEM DEFINATION**:
-### "Urea is one of the necessary item used in agriculture for the proper growth of plants
+"Urea is one of the necessary item used in agriculture for the proper growth of plants
 "Proper use of urea using a proper machine gives us the best yield.
 So for that we have come up with the idea of a Lightweight labor semi-automated backpack machine for urea dispensing.
 This machine is cost effective, aesthetically pleasing and being portable with easy handling.
